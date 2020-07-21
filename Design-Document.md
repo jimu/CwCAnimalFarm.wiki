@@ -1,3 +1,4 @@
+![Banner](https://github.com/jimu/CwCAnimalFarm/blob/master/images/banner.jpg?raw=true)
 # Animal Farm Design Document
 ## Summary
 You play Mr. Jones, owner of Manor Farm in this overhead 3D game.  You move across a scrolling map of your farm trying to keep your animals well-fed and thus happy by throwing food at them.  Hungry animals become vicious and will attack you.
