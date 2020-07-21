@@ -12,8 +12,6 @@ Adding VS Nuget Package (see [below](#getting-started-with-docfx)) doesn't gener
 - [How to use the XML documentation features](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/xmldoc/summary)
 - [<summary> (C# programming guide)](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/xmldoc/summary)
 
-# Internal Ref
-
 # Journal
 ## Search for DocFX and Visual Studio
 
