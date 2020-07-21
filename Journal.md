@@ -21,19 +21,23 @@ I used tags to identify ammo (aka food) and enemies (aka animals)
 
 * Easy Bonus Feature - Allow the player to move forward and backward - already implemented in lesson 2.1
 * Medium Bonus Feature 1 - animals spawn from left and right of screen.  The spawn randomly right now, but not from the sides of the screen, they just appear from nowhere.  spawning from the sides of the screen makes much more sense.  I'll do this and  implement enemy pooling.
-* Medium Bonus Feature 2 - If one hits you, game over console message. Did this in lesson 2.4. I'll add a real game-over screen.
+* Medium Bonus Feature 2 - If one hits you, game over console message.
 * Document code using DocFX. See [Documenting code](https://github.com/jimu/CwCAnimalFarm/wiki/Visual-Studio-Code-DoxFX-Documentation)
 * Using StartCoroutine seems to require the calling class be subclassed from Monobehavior
 
-### Editor Exception
-NullReferenceException: Object reference not set to an instance of an object
-UnityEditor.Graphs.Edge.WakeUp () (at <9061962f637f4c89b5332c95b2cf7751>:0)
-UnityEditor.Graphs.Graph.DoWakeUpEdges (System.Collections.Generic.List`1[T] inEdges, System.Collections.Generic.List`1[T] ok, System.Collections.Generic.List`1[T] error, System.Boolean inEdgesUsedToBeValid) (at <9061962f637f4c89b5332c95b2cf7751>:0)
-UnityEditor.Graphs.Graph.WakeUpEdges (System.Boolean clearSlotEdges) (at <9061962f637f4c89b5332c95b2cf7751>:0)
-UnityEditor.Graphs.Graph.WakeUp (System.Boolean force) (at <9061962f637f4c89b5332c95b2cf7751>:0)
-UnityEditor.Graphs.Graph.WakeUp () (at <9061962f637f4c89b5332c95b2cf7751>:0)
-[What is this big error I'm getting?](https://forum.unity.com/threads/what-is-this-big-error-im-getting.324597/)
-> This is an error in Unity's code, which is located in UnityEditor.Graphs.DLL. The C: in the error message refers to the Unity developer's environment when that DLL was built, not your computer. Judging from older forum posts and unityAnswers, it seems to occur most frequently when deleting and recreating animator controllers that don't have any transitions.
+* Editor Exception
+> NullReferenceException: Object reference not set to an instance of an object  
+> UnityEditor.Graphs.Edge.WakeUp () (at <9061962f637f4c89b5332c95b2cf7751>:0)  
+> UnityEditor.Graphs.Graph.DoWakeUpEdges (System.Collections.Generic.List`1[T] inEdges, System.Collections.Generic.List`1[T] ok, System.Collections.Generic.List`1[T] error, System.Boolean inEdgesUsedToBeValid) (at <9061962f637f4c89b5332c95b2cf7751>:0)  
+> UnityEditor.Graphs.Graph.WakeUpEdges (System.Boolean clearSlotEdges) (at <9061962f637f4c89b5332c95b2cf7751>:0)  
+> UnityEditor.Graphs.Graph.WakeUp (System.Boolean force) (at <9061962f637f4c89b5332c95b2cf7751>:0)  
+> UnityEditor.Graphs.Graph.WakeUp () (at <9061962f637f4c89b5332c95b2cf7751>:0)  
+[What is this big error I'm getting?](https://forum.unity.com/threads/what-is-this-big-error-im-getting.324597/)  
+> This is an error in Unity's code, which is located in UnityEditor.Graphs.DLL.  
+> The C: in the error message refers to the Unity developer's environment when that DLL was built, not your computer. Judging from older forum posts and unityAnswers, it seems to occur most frequently when deleting and recreating animator controllers that don't have any transitions.
 
-Opening my chicken prefab and clicking on it's animation controller opens an empty graph for Assets/Course Library/_Source_Files/Misc/SA_Animal_Birds.
+Opening my chicken prefab and clicking on it's animation controller opens an empty graph for Assets/Course Library/_Source_Files/Misc/SA_Animal_Birds.  
 All of the animation controllers are empty even though they are clearly walking on the screen...
+
+* Medium bonus feature complete - animals enter from left top and right sides. Colliding with player logs GAME OVER
+* Added score and ammo
