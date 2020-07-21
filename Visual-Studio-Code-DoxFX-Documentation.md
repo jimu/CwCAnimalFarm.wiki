@@ -1,6 +1,18 @@
+# Summary
+
+This is my research into using DocFX to document my projects online and reference in Visual Studio.
+
+# Results
+
+Adding VS Nuget Package (see below) doesn't generate useful documentation, but does change how member functions shown in the editor. They are now decorated like this:
+
+![DocFX Decoration](https://github.com/jimu/CwCAnimalFarm/blob/master/images/docfx_decoration.png)
+
+# Journal
 ## Search for DocFX and Visual Studio
 
 ### [Walkthrough Part I: Generate a Simple Documentation Website](https://dotnet.github.io/docfx/tutorial/walkthrough/walkthrough_create_a_docfx_project.html)
+
 ### [Getting Started with DocFX](https://dotnet.github.io/docfx/tutorial/docfx_getting_started.html)
 
 Step 3. Use DocFX integrated with Visual Studio
@@ -22,7 +34,7 @@ Step 3. Use DocFX integrated with Visual Studio
 >         packages.config
 >         toc.yml
 
-manually inspect above shows they are all bolierplate files. root index.md says to visit http://daringfireball.net/projects/markdown/ for how to write markdown files.
+manually inspect above shows they are all boilerplate files. root index.md says to visit http://daringfireball.net/projects/markdown/ for how to write markdown files.
 
 ## Search for Unity DocFX Visual Studio:
 * [NormandErwan - DocFX for Unity](https://github.com/NormandErwan/DocFxForUnity)  
