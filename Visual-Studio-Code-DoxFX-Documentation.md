@@ -4,7 +4,7 @@ This is my research into using DocFX to document my projects online and referenc
 
 # Results
 
-Adding VS Nuget Package (see [below](#getting-started-with-docfx)) [[below|#getting-started-with-docfx]] doesn't generate useful documentation, but does change how member functions shown in the editor. They are now decorated like this [[my internal link|internal-ref]] :
+Adding VS Nuget Package (see [below](#getting-started-with-docfx)) doesn't generate useful documentation, but does change how member functions shown in the editor. They are now decorated like this:
 
 ![DocFX Decoration](https://github.com/jimu/CwCAnimalFarm/blob/master/images/docfx_decoration.png)
 
