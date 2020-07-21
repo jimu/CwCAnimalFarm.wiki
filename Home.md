@@ -1,3 +1,4 @@
+![Animal Farm Banner](https://assets.sutori.com/user-uploads/image/5e857e33-0279-42fa-a7c0-ef39d527acc4/950d67308ee524aeb1e5226d8298f527.jpeg)
 # Unity Create with Code Unit 2 Project - AnimalFarm
 
 ## Summary
