@@ -23,3 +23,4 @@ I used tags to identify ammo (aka food) and enemies (aka animals)
 * Medium Bonus Feature 1 - animals spawn from left and right of screen.  The spawn randomly right now, but not from the sides of the screen, they just appear from nowhere.  spawning from the sides of the screen makes much more sense.  I'll do this and  implement enemy pooling.
 * Medium Bonus Feature 2 - If one hits you, game over console message. Did this in lesson 2.4. I'll add a real game-over screen.
 * Document code using DocFX. See [Documenting code](https://github.com/jimu/CwCAnimalFarm/wiki/Visual-Studio-Code-DoxFX-Documentation)
+* Using StartCoroutine seems to require the calling class be subclassed from Monobehavior
