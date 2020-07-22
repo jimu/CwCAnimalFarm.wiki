@@ -62,4 +62,5 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * Game over panel with score
 * Text objects can be prefabs, but they must be parented to a Canvas
 * Pause screen & pause button
+* Score increase gizmos (from center of screen)
 * Implement GameState to control GUI panels and time scale
