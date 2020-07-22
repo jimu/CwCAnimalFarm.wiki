@@ -60,3 +60,6 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * Now controlling animal animations using SetFloat and SetBool and Interval
 ### 14:25
 * Game over panel with score
+* Text objects can be prefabs, but they must be parented to a Canvas
+* Pause screen & pause button
+* Implement GameState to control GUI panels and time scale
