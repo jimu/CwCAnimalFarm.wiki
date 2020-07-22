@@ -41,3 +41,12 @@ All of the animation controllers are empty even though they are clearly walking 
 
 * Medium bonus feature complete - animals enter from left top and right sides. Colliding with player logs GAME OVER
 * Added score and ammo
+* Added Health bars  
+I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concepts I had to figure out were:
+  - cache the camera as Camera.main is expensive
+  - how to make and cache the two textures: black and green
+  - using Camera.main.WorldToScreenPoint to get screen coordinates
+  - convert screen y coordinates to GUI coordinates with Screen.height - y because the screen coordinates are bottom to top and GUI uses top to bottom
+* Assigning the various enemies maxHits, speed, and score-value.
+* assign maxHits to enemies OnEnable so pooled enemies start healthy
+* Sound effects added
