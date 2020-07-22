@@ -42,6 +42,9 @@ All of the animation controllers are empty even though they are clearly walking 
 * Medium bonus feature complete - animals enter from left top and right sides. Colliding with player logs GAME OVER
 * Added score and ammo
 * Added Health bars  
+Health bar notes: [[link](https://answers.unity.com/questions/985005/whats-an-efficient-method-for-drawing-hundreds-of.html)]
+> calling Camera.main essentially searched for the camera tagged appropriately every time and is INCREDIBLY slow. Caching the main camera in a public field of a manager class fixed the problem completely 
+
 I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concepts I had to figure out were:
   - cache the camera as Camera.main is expensive
   - how to make and cache the two textures: black and green
