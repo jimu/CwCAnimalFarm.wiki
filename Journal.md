@@ -53,3 +53,10 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * Assigning the various enemies maxHits, speed, and score-value.
 * assign maxHits to enemies OnEnable so pooled enemies start healthy
 * Sound effects added
+## 2020-07-22 12:52
+* I opened a scene from another project (Pong) and now there is an animation graph window open with states.  Before this, the animation grid was empty and I was receiving non-stop animation-grid warning messages even when the game wasn't playing.  The animation grid is now displaying properly with states and errors are gone.
+* When animals are fed, they now sink through the ground. Now their pooled instance is released only after they fall down far enough.
+* TODO: need animations showing score increase (i.e., "+2"), life lost (expanding heart), animal escape (particle effect) and player death (animation)
+* Now controlling animal animations using SetFloat and SetBool and Interval
+### 14:25
+* Game over panel
