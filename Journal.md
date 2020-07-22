@@ -59,4 +59,4 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * TODO: need animations showing score increase (i.e., "+2"), life lost (expanding heart), animal escape (particle effect) and player death (animation)
 * Now controlling animal animations using SetFloat and SetBool and Interval
 ### 14:25
-* Game over panel
+* Game over panel with score
