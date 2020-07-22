@@ -64,3 +64,4 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * Pause screen & pause button
 * Score increase gizmos (from center of screen)
 * Implement GameState to control GUI panels and time scale
+* Implementing a UI Panel as a loadable resource or prefab has complications related to maintaining references outside of the prefab
