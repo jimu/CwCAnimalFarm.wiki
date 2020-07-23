@@ -65,3 +65,8 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * Score increase gizmos (from center of screen)
 * Implement GameState to control GUI panels and time scale
 * Implementing a UI Panel as a loadable resource or prefab has complications related to maintaining references outside of the prefab
+### 23:36
+* Start Menu
+* Highscores Panel (not functional)
+* Demo Mode button (not functional)
+* Tool Tips on Start Menu - easy! [IPointerEnterHandler and IPointerExitHandler for panel images tooltip management](https://forum.unity.com/threads/ipointerenterhandler-and-ipointerexithandler-for-panel-images-tooltip-management.295870/)
