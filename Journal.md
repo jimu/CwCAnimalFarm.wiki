@@ -118,3 +118,29 @@ Steps to implement on Centos 8:
 - Better: curl http://osaka.jimu.net:8080/scores?ctx=my-compo-2018
 - Post:  
     `curl http://osaka.jimu.net:8080/scores?ctx=my-compo-2018 -d '{"player":"Jim","score":99,"proof":"optional proof"}' --header "Content-Type: application/json"`
+- Bugs:
+  - Server.js: saveScore(scoreObj) should be `saveScore(score)`
+  - index.js: var bodyParser = require('body-parser');
+  - index.js: app.use( bodyParser.urlencoded({ extended: true }) );
+  - Error: SQLITE_MISUSE: not an error
+  - "optional proof" is surrounded by quotation marks for some reason:  
+`try saveScore:   score={"error":"","value":{"context":1,"player":"Jim","value":99,"trust":0.5,"proof":"\"optional proof\""}}`
+
+ schema:
+CREATE TABLE `score` (`id` integer not null primary key autoincrement, `player` varchar(32) not null, `context` integer, `value` float not null, `trust` float null, `proof` undefined, `created_at` datetime not null default CURRENT_TIMESTAMP, `updated_at` datetime not null default CURRENT_TIMESTAMP, foreign key(`context`) references `context`(`id`));
+CREATE INDEX `score_player_index` on `score` (`player`);
+
+
+ | context | integer | json |
+ |---------|---------|------|
+ | id      | integer | no   |
+ | player  | varchar(32) | * |
+ | context | int     | no   |
+ | value   | float   | no=score |
+ | trust   | float   | none     |
+ | proof   | undefined | "optional proof" |
+ | created_at | datetime | no
+ | updated_at | datetime | no
+ | foreign key(context) | | no
+
+
