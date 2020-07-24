@@ -1,9 +1,9 @@
 # Version 0.0.2 Feature List
-* Complete project and source code available on **GitHub**[GitHub](https://github.com/jimu/CwCAnimalFarm)
-* [Design Document](https://github.com/jimu/CwCAnimalFarm/wiki/Design-Document) available
-* [Project Journal](https://github.com/jimu/CwCAnimalFarm/wiki/Journal) available
-* **Coroutines ** for animal spawning
-* **Object pooling** for animal and food GameObjects
+* Complete project and source code available on [GitHub](https://github.com/jimu/CwCAnimalFarm)
+* [Design Document](https://github.com/jimu/CwCAnimalFarm/wiki/Design-Document) available online
+* [Project Journal](https://github.com/jimu/CwCAnimalFarm/wiki/Journal) available online
+* Coroutines for animal spawning
+* Object pooling for animal and food GameObjects
 * Uses Canvas and text objects to report score and food
 * Uses a heart sprite to display player lives  
 The number of hearts displayed on the UI is controlled by setting the object width
