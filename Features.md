@@ -17,6 +17,7 @@ The number of hearts displayed on the UI is controlled by setting the object wid
   - Escape from map sound effect
 * Fed animals sink through floor
 * Player throws food at mouse instead of always up
+* Limited food inventory (i.e., ammo)
 * Animals have hunger/health bars. Uses OnGUI()
 * Animated score icons float up and expand to make scoring more rewarding
 * Animal animations for walking and feeding are used
