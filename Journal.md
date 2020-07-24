@@ -96,3 +96,4 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 ## 2020-07-24
 * Added EventSystem.current.IsPointerOverGameObject() to player fire projectile to prevent firing when pause button pressed.
 * Added control/instruction panel
+* Added quote and periodic cycling
