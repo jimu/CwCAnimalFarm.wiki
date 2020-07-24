@@ -23,6 +23,7 @@ The number of hearts displayed on the UI is controlled by setting the object wid
 * Game over panel with score
 * Pause screen with continue and restart buttons
 * Start menu with start game and leaderboard buttons
-* Online leaderboard using UnityWebRequest
+* In-game leaderboard using UnityWebRequest
+* [Online leaderboard](https://osaka.jimu.net/cwc/) with all player scores
 * Tool tips on start menu
 * Save player name using PlayerPrefs
