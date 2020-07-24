@@ -83,4 +83,4 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
   - Pushing a second commit fixed this for me.
 * Add <!DOCTYPE html>
 * If you are not using Jekyll, delete the _config.yml file from the repository
-
+* Input validation on player name input field
