@@ -53,19 +53,19 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * Assigning the various enemies maxHits, speed, and score-value.
 * assign maxHits to enemies OnEnable so pooled enemies start healthy
 * Sound effects added
-## 2020-07-22 12:52
+## 2020-07-22 
 * I opened a scene from another project (Pong) and now there is an animation graph window open with states.  Before this, the animation grid was empty and I was receiving non-stop animation-grid warning messages even when the game wasn't playing.  The animation grid is now displaying properly with states and errors are gone.
 * When animals are fed, they now sink through the ground. Now their pooled instance is released only after they fall down far enough.
 * TODO: need animations showing score increase (i.e., "+2"), life lost (expanding heart), animal escape (particle effect) and player death (animation)
 * Now controlling animal animations using SetFloat and SetBool and Interval
-### 14:25
+
 * Game over panel with score
 * Text objects can be prefabs, but they must be parented to a Canvas
 * Pause screen & pause button
 * Score increase gizmos (from center of screen)
 * Implement GameState to control GUI panels and time scale
 * Implementing a UI Panel as a loadable resource or prefab has complications related to maintaining references outside of the prefab
-### 23:36
+
 * Start Menu
 * Highscores Panel (not functional)
 * Demo Mode button (not functional)
@@ -76,3 +76,5 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * client uses UnityWebRequest
 * It seems OnEnabled() can fire before Awake() or Start() if GameObject starts inactive
 * Player name for high scores saved in playerprefs
+* WebGL Build caused Awake order to change. I mustn't assume the order objects are initialized in Awake and Start
+* Published v0.0.2 webgl build to gh-pages
