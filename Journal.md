@@ -78,3 +78,9 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * Player name for high scores saved in playerprefs
 * WebGL Build caused Awake order to change. I mustn't assume the order objects are initialized in Awake and Start
 * Published v0.0.2 webgl build to gh-pages
+* [Tips](https://stackoverflow.com/questions/45362628/github-pages-site-not-detecting-index-html) for getting github pages to use index.html:  
+  - If you don't use Jekyll, the workaround is to place a file named .nojekyll in the root directory.
+  - Pushing a second commit fixed this for me.
+* Add <!DOCTYPE html>
+* If you are not using Jekyll, delete the _config.yml file from the repository
+
