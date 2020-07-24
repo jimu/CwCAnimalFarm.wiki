@@ -97,3 +97,4 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * Added EventSystem.current.IsPointerOverGameObject() to player fire projectile to prevent firing when pause button pressed.
 * Added control/instruction panel
 * Added quote and periodic cycling
+* Moved tips to status bar and added game version to middle of start screen
