@@ -73,6 +73,13 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 
 ## 2020-07-23
 * Leaderboard server implemented using php & mysql
+
+### Construct Tutorial - Highscores
+[Construct Tutorial Link](https://www.construct.net/en/tutorials/creating-own-leaderboard-1032)
+- note: php files have txt extension
+`sudo dnf install mariadb mariadb-server`
+`sudo systemctl start mariadb`
+`sudo systemctl enable mariadb`
 * client uses UnityWebRequest
 * It seems OnEnabled() can fire before Awake() or Start() if GameObject starts inactive
 * Player name for high scores saved in playerprefs
@@ -86,3 +93,5 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * Input validation on player name input field (name must be 3+ characters and not start with blank)
 * Limit character names to 15 characters
 * Pressing ENTER submits highscore. uses listener.
+## 2020-07-24
+* Added EventSystem.current.IsPointerOverGameObject() to player fire projectile to prevent firing when pause button pressed.
