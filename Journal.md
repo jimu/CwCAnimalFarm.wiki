@@ -76,20 +76,20 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 
 ### Construct Tutorial - Highscores
 [Construct Tutorial Link](https://www.construct.net/en/tutorials/creating-own-leaderboard-1032)
-- note: php files have txt extension
-`sudo dnf install mariadb mariadb-server`
-`sudo systemctl start mariadb`
-`sudo systemctl enable mariadb`
-* client uses UnityWebRequest
+- note: php files have txt extension  
+`sudo dnf install mariadb mariadb-server`  
+`sudo systemctl start mariadb`  
+`sudo systemctl enable mariadb`  
+* client uses UnityWebRequest  
 * It seems OnEnabled() can fire before Awake() or Start() if GameObject starts inactive
 * Player name for high scores saved in playerprefs
 * WebGL Build caused Awake order to change. I mustn't assume the order objects are initialized in Awake and Start
 * Published v0.0.2 webgl build to gh-pages
 * [Tips](https://stackoverflow.com/questions/45362628/github-pages-site-not-detecting-index-html) for getting github pages to use index.html:  
-  - If you don't use Jekyll, the workaround is to place a file named .nojekyll in the root directory.
-  - Pushing a second commit fixed this for me.
-* Add <!DOCTYPE html>
-* If you are not using Jekyll, delete the _config.yml file from the repository
+    - If you don't use Jekyll, the workaround is to place a file named .nojekyll in the root directory.
+    - Pushing a second commit fixed this for me.
+    - Add `<!DOCTYPE html>`
+   - If you are not using Jekyll, delete the _config.yml file from the repository
 * Input validation on player name input field (name must be 3+ characters and not start with blank)
 * Limit character names to 15 characters
 * Pressing ENTER submits highscore. uses listener.
