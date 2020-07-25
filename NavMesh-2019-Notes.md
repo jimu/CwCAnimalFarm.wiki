@@ -45,3 +45,9 @@ Unfortunately, there is no such thing in unity 2019. There's "Nav Mesh Agent" an
 
 # [Artificial Intelligence for Beginners](https://learn.unity.com/course/artificial-intelligence-for-beginners)
 - source: holistic3d.com
+Instructor is running 2018.2.11f1 :(
+1. Tutorial Cartesian Coordinates. Grade school geometry
+2. Vectors Part 1 - recommends using LateUpdate because it occurs after all the physics have occurred.
+
+# Solution
+Turn Gizmo's on to see nav mesh
