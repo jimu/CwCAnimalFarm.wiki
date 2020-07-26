@@ -1,3 +1,5 @@
+This configures Apache to listen on port 7777 for WSS traffic, strip the SSL layer and forward just the WS packets to a unity server on this machine (localhost) that is listening on port 7778
+
     <IfModule mod_ssl.c>
     Listen 7777
     
