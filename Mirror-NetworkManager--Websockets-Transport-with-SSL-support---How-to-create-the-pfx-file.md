@@ -24,8 +24,12 @@ For example, you might configure your gameserver account as follows:
       mkdir /home/$U/ssl /home/$U/build
       mv certificate.pfx /home/$U/ssl
       chown $U.$U -R /home/$U/ssl
-      chmod 500 -R /home/$U
+      chmod 500 -R /home/$U/ssl
 
 In unity you would enter:
 
-mirror_websocket_transport_screenshot![Mirror Websocket Transport Screenshot](https://www.jimu.net/gh-pages/images/pong/mirror_websocket_transport_screenshot.png)
+![Mirror Websocket Transport Screenshot](https://www.jimu.net/images/pong/mirror_websocket_transport_screenshot.png)
+
+Build your server:
+
+![Mirror Websocket Transport Screenshot](https://www.jimu.net/images/pong/mirror_build_screenshot.png)
