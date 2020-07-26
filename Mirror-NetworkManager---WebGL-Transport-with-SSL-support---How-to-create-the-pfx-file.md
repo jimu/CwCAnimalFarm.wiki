@@ -1,0 +1,8 @@
+These steps assume:
+
+* You have shell access to a linux server
+* You have a domain and have decided on a subdomain to host your unity game server
+* You have successfully obtained a Let's Encrypt SSL certificate for this subdomain
+
+    cd /etc/letsencrypt/live/mysubdomain.mydomain.net
+    openssl pkcs12 -export -out certificate.pfx -inkey privkey.pem -in cert.pem
