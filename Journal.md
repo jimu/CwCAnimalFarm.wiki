@@ -98,3 +98,6 @@ I overloaded OnGUI() and used GUI.DrawTexture to make the bars.  The key concept
 * Added control/instruction panel
 * Added quote and periodic cycling
 * Moved tips to status bar and added game version to middle of start screen
+## 2020-07-26
+* Added terrain - hills, trees, grass, stones, buildings...
+* Game objects follow tje terrain hieght
