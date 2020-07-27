@@ -1,0 +1,1 @@
+https://va.lent.in/opening-links-in-a-unity-webgl-project/
